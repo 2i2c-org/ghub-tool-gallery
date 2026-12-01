@@ -41,6 +41,9 @@ jobs:
         run: npm install
       - name: Generate list
         run: ./generate-names.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: Build HTML Assets
         run: myst build --html
       - name: Upload artifact
