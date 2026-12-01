@@ -1,0 +1,21 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: f69bcf2c-2791-4b21-b7d9-decc7a216c2b
+  title: Tool Gallery
+  description: A gallery of reproducible tools
+  # keywords: []
+  # authors: []
+  # github:
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  plugins:
+    # myst-listing renders the gallery (released plugin; see developing.md).
+    - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
+    # searchfilter adds the live filter box above the gallery.
+    - https://raw.githubusercontent.com/jupyter-book/myst-plugins/main/plugins/searchfilter/searchfilter.mjs
+    - ./tools.mjs
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
