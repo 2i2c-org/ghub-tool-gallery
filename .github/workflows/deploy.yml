@@ -37,6 +37,10 @@ jobs:
           node-version: 24.x
       - name: Install MyST
         run: npm install -g mystmd
+      - name: Install deps
+        run: npm install
+      - name: Generate list
+        run: ./generate-names.sh
       - name: Build HTML Assets
         run: myst build --html
       - name: Upload artifact
